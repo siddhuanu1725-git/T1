@@ -43,6 +43,8 @@ public class CalculatorTest {
         assertFalse(result < 0);  // 10 is not negative
     }
     
+
+
     // ============ assertThrows ============
     @Test
     public void testDivideByZeroThrowsException() {

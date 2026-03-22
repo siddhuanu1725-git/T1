@@ -3,9 +3,6 @@ public class Calculator {
         return a + b;
     }
     
-
-
-    
     // Method that throws ArithmeticException
     public int divide(int a, int b) throws ArithmeticException {
         if (b == 0) {
